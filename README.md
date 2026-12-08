@@ -21,6 +21,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Subramanyam-1426/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Subramanyam-1426/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Subramanyam-1426/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Linked List
 |  |
 | ------- |
@@ -34,6 +35,7 @@
 | [0009-palindrome-number](https://github.com/Subramanyam-1426/leetcode/tree/master/0009-palindrome-number) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Subramanyam-1426/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0390-elimination-game](https://github.com/Subramanyam-1426/leetcode/tree/master/0390-elimination-game) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Subramanyam-1426/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1922-count-good-numbers](https://github.com/Subramanyam-1426/leetcode/tree/master/1922-count-good-numbers) |
 ## Recursion
 |  |
@@ -154,4 +156,8 @@
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Subramanyam-1426/leetcode/tree/master/2256-minimum-average-difference) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Subramanyam-1426/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
