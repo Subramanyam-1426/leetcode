@@ -14,6 +14,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Subramanyam-1426/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0079-word-search](https://github.com/Subramanyam-1426/leetcode/tree/master/0079-word-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Subramanyam-1426/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Subramanyam-1426/leetcode/tree/master/2256-minimum-average-difference) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Subramanyam-1426/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Hash Table
 |  |
@@ -149,4 +150,8 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Subramanyam-1426/leetcode/tree/master/0011-container-with-most-water) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Subramanyam-1426/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Subramanyam-1426/leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
