@@ -10,9 +10,9 @@ int main() {
         vector<int> a(n);
         for(i=0;i<n;i++) cin>>a[i];
         sort(a.begin(),a.end());
-        int ans=LLONG_MAX,sum=0;
+        long long ans=LLONG_MAX,sum=0;
         for(i=0;i<n;i++){
-            int cost=(2LL*(n-i-1)+1)*a[0]+sum;
+            long long cost=(2LL*(n-i-1)+1)*a[0]+sum;
             ans=min(ans,cost);
             if(i<n-1) {
                 sum+=a[i+1];
